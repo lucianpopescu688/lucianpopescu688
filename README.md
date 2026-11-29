@@ -1,6 +1,6 @@
 ## Hi, I'm Lucian Popescu
 
-Final-year **B.Sc. Information Engineering** student at **Babeș-Bolyai University** in Cluj-Napoca, Romania (Ranked 4th in specialization), building backend services, full-stack web platforms, and low-level systems/compiler tools.
+Final-year **B.Sc. Information Engineering** student at **Babeș-Bolyai University** in Cluj-Napoca, Romania, building backend services, full-stack web platforms, and low-level systems/compiler tools.
 
 - **Languages:** Java, Python, SQL, C, C++, Kotlin
 - **Backend & Data:** Spring Boot, Spring Security (JWT), Spring Data JPA, Node.js, PostgreSQL, RabbitMQ, Flyway, REST / OpenAPI
