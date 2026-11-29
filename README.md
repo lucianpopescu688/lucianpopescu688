@@ -21,9 +21,9 @@ Final-year **B.Sc. Information Engineering** student at **Babeș-Bolyai Universi
   Core-banking web application built during the Cloudflight Integra traineeship supporting multi-account management, scheduled transfers, deposits, investments, ANAF tax workflows, and real-time notifications.  
   *Java · Spring Boot · Spring Security (JWT) · React · RabbitMQ · Flyway · Docker*
 
-- **[Multi-Threaded Language Interpreter](https://github.com/lucianpopescu688/ProgrammingParadigms)**  
-  Concurrent programming language interpreter built from scratch with a pre-execution AST static type-checker, custom garbage collector, lock table thread synchronization, and a step-by-step visual debugger.  
-  *Java · JavaFX · Concurrency · Custom AST & Memory Management*
+- **[Service Buddy — Offline-First Vehicle Maintenance App](https://github.com/lucianpopescu688/Mobile_Application_Development)**  
+  Android companion app for tracking multi-vehicle service schedules and document deadlines offline, paired with REST synchronization and a real-time WebSocket backend.  
+  *Kotlin · Android (MVVM) · Room (SQLite) · Retrofit · Spring Boot WebSockets*
 
 - **[Cloud Infrastructure DSL Compiler Frontend](https://github.com/lucianpopescu688/FLCD)**  
   Lexical scanner and conflict-free LALR(1) parser built for a custom declarative cloud-provisioning language, backed by deterministic finite automata and an open-addressing hash symbol table.  
