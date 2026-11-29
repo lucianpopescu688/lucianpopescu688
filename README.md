@@ -2,9 +2,9 @@
 
 Final-year **B.Sc. Information Engineering** student at **Babeș-Bolyai University** in Cluj-Napoca, Romania (Ranked 4th in specialization), building backend services, full-stack web platforms, and low-level systems/compiler tools.
 
-- **Languages:** Java (21), TypeScript, JavaScript, Python, SQL, C, C++, Kotlin
+- **Languages:** Java, Python, SQL, C, C++, Kotlin
 - **Backend & Data:** Spring Boot, Spring Security (JWT), Spring Data JPA, Node.js, PostgreSQL, RabbitMQ, Flyway, REST / OpenAPI
-- **Frontend & Mobile:** React 19, TanStack Query/Router, Tailwind CSS, JavaFX, Android (Kotlin, MVVM, Room)
+- **Frontend & Mobile:** React 19, Tailwind CSS, JavaFX, Android (Kotlin, MVVM, Room)
 - **DevOps & Testing:** Docker, Docker Compose, Nginx, GitHub Actions, JUnit 5, Testcontainers, Linux
 
 ### Selected Engineering Projects
