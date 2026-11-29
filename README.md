@@ -9,12 +9,29 @@ Final-year **B.Sc. Information Engineering** student at **Babeș-Bolyai Universi
 
 ### Selected Engineering Projects
 
-- **[AutoSync — Vehicle Fleet Management Platform](https://github.com/lucianpopescu688/VehicleManagementSystem_AutoSync)** — Containerized full-stack platform (`Java 21`, `Spring Boot`, `React 19`, `TypeScript`, `PostgreSQL`, `RabbitMQ`, `Orval`, `Testcontainers`, `GitHub Actions`).
-- **[DyslexiaReader Desktop](https://github.com/Dyslexia-Project/DyslexiaReader-Desktop) & [Web Platform](https://github.com/Dyslexia-Project/DyslexiaReader-Platform)** — Native Windows assistive reading app (`C++`, `Direct2D`, screen OCR, TTS) paired with a `Spring Boot` + `React` profile-sync backend.
-- **[Bank App — Cloudflight Integra](https://github.com/integra-bank-app/bank-app)** — Full-stack banking simulation (`Java / Spring Boot`, `TypeScript / React`, `JWT RBAC`, `RabbitMQ`, `Flyway`).
-- **[Multi-Threaded Language Interpreter](https://github.com/lucianpopescu688/ProgrammingParadigms)** — Concurrent language interpreter in `Java` with an AST static type-checker, safe garbage collector, lock table, and `JavaFX` visual debugger.
-- **[Cloud Infrastructure DSL Parser (FLCD)](https://github.com/lucianpopescu688/FLCD)** — Lexical scanner and conflict-free 107-production LALR(1) parser in `C` (`Flex`, `Yacc/Bison`).
-- **[Parallel & Distributed Algorithms (DPP)](https://github.com/lucianpopescu688/DPP)** — Multithreaded 2D matrix convolution, `MPI` big-integer pipelines, and concurrent producer-consumer workloads in `C++` and `Java`.
+- **[AutoSync — Vehicle Fleet Management Platform](https://github.com/lucianpopescu688/VehicleManagementSystem_AutoSync)**  
+  Full-stack web platform for tracking company vehicles, mileage logs, legal documents, and service bookings, with background workers sending automated maintenance and expiration alerts.  
+  *Java 21 · Spring Boot · React · PostgreSQL · RabbitMQ · Flyway · Testcontainers · Docker*
+
+- **[DyslexiaReader — Desktop](https://github.com/Dyslexia-Project/DyslexiaReader-Desktop) & [Web Platform](https://github.com/Dyslexia-Project/DyslexiaReader-Platform)**  
+  Native Windows reading assistant that captures any area of the screen via OCR and reformats it into customizable, distraction-free layouts (floating card, sidecar dock, reading ruler, text-to-speech) synced with a web dashboard.  
+  *C++ · Direct2D · Win32 API · OCR & TTS · Spring Boot & React sync backend*
+
+- **[Bank App — Cloudflight Integra](https://github.com/integra-bank-app/bank-app)**  
+  Core-banking web application built during the Cloudflight Integra traineeship supporting multi-account management, scheduled transfers, deposits, investments, ANAF tax workflows, and real-time notifications.  
+  *Java · Spring Boot · Spring Security (JWT) · React · RabbitMQ · Flyway · Docker*
+
+- **[Multi-Threaded Language Interpreter](https://github.com/lucianpopescu688/ProgrammingParadigms)**  
+  Concurrent programming language interpreter built from scratch with a pre-execution AST static type-checker, custom garbage collector, lock table thread synchronization, and a step-by-step visual debugger.  
+  *Java · JavaFX · Concurrency · Custom AST & Memory Management*
+
+- **[Cloud Infrastructure DSL Compiler Frontend](https://github.com/lucianpopescu688/FLCD)**  
+  Lexical scanner and conflict-free LALR(1) parser built for a custom declarative cloud-provisioning language, backed by deterministic finite automata and an open-addressing hash symbol table.  
+  *C · Flex (Lex) · Yacc/Bison*
+
+- **[Parallel & Distributed Computing Suite](https://github.com/lucianpopescu688/DPP)**  
+  High-performance multithreaded and distributed implementations of memory-constrained in-place 2D matrix convolution, MPI big-integer arithmetic pipelines, and concurrent producer-consumer queues.  
+  *C++ · C (MPI) · Java*
 
 ### Connect
 
